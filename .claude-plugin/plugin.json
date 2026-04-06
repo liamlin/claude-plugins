@@ -1,0 +1,11 @@
+{
+  "name": "liamlin-marketplace",
+  "version": "1.0.0",
+  "description": "Marketplace index and management tools for Liam Lin's Claude Code plugins.",
+  "author": {
+    "name": "Liam Lin",
+    "url": "https://github.com/liamlin"
+  },
+  "repository": "https://github.com/liamlin/claude-plugins",
+  "license": "MIT"
+}
