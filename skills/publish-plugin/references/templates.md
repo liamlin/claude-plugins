@@ -113,4 +113,3 @@ Steps:
 3. Copy `SKILL.md` to `skills/{skill-name}/SKILL.md`
 4. Update README with marketplace install instructions
 5. Add LICENSE file if missing
-```
