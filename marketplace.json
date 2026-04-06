@@ -1,0 +1,46 @@
+{
+  "name": "liamlin-plugins",
+  "description": "Claude Code plugins by Liam Lin — learning tools, workflow utilities, and dev infrastructure.",
+  "owner": {
+    "name": "Liam Lin",
+    "url": "https://github.com/liamlin"
+  },
+  "plugins": [
+    {
+      "name": "lg",
+      "source": {
+        "source": "github",
+        "repo": "liamlin/learning-guide"
+      },
+      "description": "Learn-by-building system — turns project development into structured learning with dual-track progress tracking.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "category": "workflow",
+      "tags": ["learning", "education", "curriculum", "learn-by-building"]
+    },
+    {
+      "name": "parallel-dev-preview",
+      "source": {
+        "source": "github",
+        "repo": "liamlin/claude-plugin-parallel-preview"
+      },
+      "description": "Set up any monorepo for parallel agent development with isolated ports, databases, and live preview URLs per worktree.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "devops",
+      "tags": ["worktree", "parallel-development", "monorepo", "devops"]
+    },
+    {
+      "name": "park",
+      "source": {
+        "source": "github",
+        "repo": "liamlin/claude-skill-park"
+      },
+      "description": "Capture, view, and resume unfinished work across sessions with structured handoff files.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "category": "workflow",
+      "tags": ["workflow", "handoff", "session-management", "parking"]
+    }
+  ]
+}
